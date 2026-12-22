@@ -1,0 +1,48 @@
+{
+  "category": {
+    "zh": "MOS 形变",
+    "en": "MOS Deform"
+  },
+  "name": {
+    "zh": "mos_色散扭曲",
+    "en": "mos_warpchroma"
+  },
+  "description": {
+    "zh": "多波段光谱色散扭曲：对红端 (From) 与蓝端 (To) 独立配置缩放距离、旋转与偏移，中间光谱使用白平衡归一化曲线平滑积分，支持镜头径向色散、色度增强与边缘拼贴模式。",
+    "en": "Multi-band spectral chromatic warp: independently transforms the Red end (From) and Blue end (To) in Z distance, rotation, and shift with white-balanced smooth spectral integration, lens radial dispersion, chroma boost, and edge wrap modes."
+  },
+  "groups": {
+    "红端 (From)": { "zh": "红端 (From)", "en": "Red End (From)" },
+    "蓝端 (To)": { "zh": "蓝端 (To)", "en": "Blue End (To)" },
+    "光谱与镜头": { "zh": "光谱与镜头", "en": "Spectrum & Lens" },
+    "采样与输出": { "zh": "采样与输出", "en": "Sampling & Output" }
+  },
+  "params": {
+    "center": { "name": { "zh": "扭曲中心", "en": "Center" } },
+    "steps": { "name": { "zh": "光谱步数", "en": "Steps" } },
+    "curve": { "name": { "zh": "光谱曲线偏移", "en": "Spectrum Curve" } },
+
+    "from_z": { "name": { "zh": "缩放距离 (Z Dist)", "en": "From Z Dist" } },
+    "from_rotate": { "name": { "zh": "旋转角度", "en": "From Rotate" } },
+    "from_shift_x": { "name": { "zh": "X 偏移 px", "en": "From Shift X px" } },
+    "from_shift_y": { "name": { "zh": "Y 偏移 px", "en": "From Shift Y px" } },
+
+    "to_z": { "name": { "zh": "缩放距离 (Z Dist)", "en": "To Z Dist" } },
+    "to_rotate": { "name": { "zh": "旋转角度", "en": "To Rotate" } },
+    "to_shift_x": { "name": { "zh": "X 偏移 px", "en": "To Shift X px" } },
+    "to_shift_y": { "name": { "zh": "Y 偏移 px", "en": "To Shift Y px" } },
+
+    "radial_warp": { "name": { "zh": "径向镜头色散", "en": "Radial Lens Warp" } },
+    "color_boost": { "name": { "zh": "色度增强 %", "en": "Color Boost %" } },
+
+    "wrap_mode": {
+      "name": { "zh": "边缘模式", "en": "Wrap Mode" },
+      "options": {
+        "zh": ["镜像边缘 (Mirror)", "边缘延展 (Clamp)", "平铺重复 (Repeat)", "透明边界 (Transparent)"],
+        "en": ["Mirror", "Clamp", "Repeat", "Transparent"]
+      }
+    },
+    "preserve_alpha": { "name": { "zh": "保持原 Alpha", "en": "Preserve Alpha" } },
+    "mix": { "name": { "zh": "总体混合 %", "en": "Mix %" } }
+  }
+}
